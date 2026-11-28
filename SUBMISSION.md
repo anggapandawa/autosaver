@@ -17,9 +17,8 @@ No bot, no keeper, no server. Your savings are withdrawable at any time.
 
 ## Repo
 
-- Public repo link: _TODO — push this local repo to GitHub (public) and paste the link here._
-  (Local path: `bounty-hunt/reactive-autosaver/`; git repo initialized locally,
-  no remote configured — pushing needs the user's GitHub account.)
+- Public repo link: https://github.com/anggapandawa/autosaver (public, pushed 28 Nov 2026).
+  (Local path: `bounty-hunt/reactive-autosaver/`.)
 
 ## Deployed contracts
 
