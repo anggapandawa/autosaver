@@ -1,0 +1,6 @@
+out/
+cache/
+broadcast/
+.env.testnet
+live-loop-results.txt
+*.log

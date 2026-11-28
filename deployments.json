@@ -1,0 +1,53 @@
+{
+  "network": {
+    "origin_chain": "Base Sepolia (84532)",
+    "reactive_chain": "Reactive Lasna (5318007)"
+  },
+  "deployer_employer": "0x16490bb55beee6Ed0e7Eec0F5dd0A3AEEe15D946",
+  "user": "0x204F41acfa831dd4AF8eDDD61d7EEC9C5300Cd76",
+  "contracts": {
+    "SaveToken_base_sepolia": "0x9AdEDE498B1C8f7d4A8fC8D5Bc08Cb3D8F3ac81d",
+    "SavingsVault_base_sepolia": "0x74ea40B45E6d829413eBd042C1446d7e6528DC1E",
+    "AutoSaverCallback_base_sepolia": "0x3478756b8C4B0ff6A74619142f20caDF0102Db1C",
+    "AutoSaverReactive_lasna": "0x8FF00a794dD7541e130A3f0Bd35f69f7104b95bd"
+  },
+  "config": {
+    "threshold_save_wei": "100000000000000000000",
+    "save_bps": 1000
+  },
+  "system_contract": "0x8888888888888888888888888888888888888888",
+  "base_sepolia_callback_proxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+  "live_loops": [
+    {
+      "loop": 1,
+      "deposit_save": "1000",
+      "saved_save": "100",
+      "vault_total_save": "100",
+      "date": "2026-11-26",
+      "origin_tx_base_sepolia": "0x16aed86a9a78c18123e31df787a06a166a47414fd3eb1c72c7822e972fa4631b",
+      "reactive_tx_lasna": "0x543b70d159bcaa1d06e06a4e246448ee428dbbc498df46629f744734b35a34ec",
+      "callback_tx_base_sepolia": "0x4aabff2e2d9c1cdc7be4e4429cf07207d42bda61781b3628b2dd009fba2ac8fc"
+    },
+    {
+      "loop": 2,
+      "deposit_save": "500",
+      "saved_save": "50",
+      "vault_total_save": "150",
+      "date": "2026-11-26",
+      "origin_tx_base_sepolia": "0x27a886eff3dcf2825ae68ea334273dc378865f7e74c4040ce804aa5d49851af9",
+      "reactive_tx_lasna": "0xb25979fea3c1a1a59eafbbb87c909fbae2a130c4c97689c7cb818644d31b0c41",
+      "callback_tx_base_sepolia": "0x1ae4040000ee355abb6bec36c7bd8e8dd8f13902293601ebd269662f0cb1c3d9"
+    },
+    {
+      "loop": 3,
+      "deposit_save": "200",
+      "saved_save": "20",
+      "vault_total_save": "170",
+      "date": "2026-11-27",
+      "origin_tx_base_sepolia": "0x3e881c0bd1292666ab3afe5e000375ea4fd9f3bd70df75b9ee6d7000377e6376",
+      "reactive_tx_lasna": "0x063926e8b57b4a7e8e78b48b7d4b7a6fc02aee2d82c5dd8a119dcf8565d255d2",
+      "callback_tx_base_sepolia": "0xaf234539e77a3514ee78b5d862d47e6f28cd1eb0ff51db93e9ce4bebeed30b95"
+    }
+  ],
+  "verified_live_at": "2026-11-27T09:54:08Z"
+}

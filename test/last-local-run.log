@@ -1,0 +1,34 @@
+deployer/user: 0x5cD980D9121731099C4aA6A82852cB8Bb91582b2
+fake proxy:    0x3d6A96B6e9E057385f0F7482BDD895189245FB33
+employer:      0xDDE1FF5908411236aCdbFB81F4BD3370Fe0df5c3
+funded SYSTEM with 1 ETH for impersonated react() calls
+impersonating SYSTEM and proxy
+mock system: 0x7b54305786a3a1988d8849dF5E2F10A47392458D (code installed at SYSTEM 0x8888888888888888888888888888888888888888)
+predicted token:    0xc7ABefE8c7D1fC555813E6b4511081e8fB710184
+predicted callback: 0x24d2E0bA3e5DbcCfBC7FCaC6c10C63fA049812E4
+reactive: 0xf8b7B276758c78AE8551cb0fb553Ed4832acF442
+token:    0xc7ABefE8c7D1fC555813E6b4511081e8fB710184
+vault:    0xc7d39fEe08cD4b6b936bFe5272F8AC44A49F1d48
+callback: 0x24d2E0bA3e5DbcCfBC7FCaC6c10C63fA049812E4
+wired: reactive->callback, employer funded, user approved callback
+--- LOOP 1: deposit 1000 SAVE (origin tx 0x2825ace7a4cf4768d4f4182103ba4aaacfb57590d347c823726998814b8d884c) ---
+reactive tx: 0x8576b63d636bc587478589fcc3bd6dd666cf442220b9f776e92bf90c0bf3c85c
+react() status: success; SYSTEM mock recorded CallbackRequestedV1
+callback tx: 0xeb08f9b8c9ab93901e8964954a1164a8581cf17a5484f86d12847fcb85a7f8aa
+ok: LOOP 1: deposit 1000 SAVE vault total (wei) = 100000000000000000000
+--- LOOP 2: deposit 500 SAVE (origin tx 0x6eeed419674edb8ea128a74dd06f8c63b936a7edea35f40676ab83a15f992069) ---
+reactive tx: 0xaa9dfbd9237a6e861cc809333a87bdf26200eb4ca2383a9a31c589137b7cfe86
+react() status: success; SYSTEM mock recorded CallbackRequestedV1
+callback tx: 0x2e43c55377ac9d92bf495ff2c6ffd0d58050068aa7cbe52dd389681778358a15
+ok: LOOP 2: deposit 500 SAVE vault total (wei) = 150000000000000000000
+--- LOOP 3 (negative): deposit 50 SAVE, below 100 SAVE threshold ---
+ok: below-threshold react() logs (DepositSeen only, no CallbackRequested) = 1
+ok: vault unchanged after below-threshold deposit = 150000000000000000000
+--- AUTH negative tests ---
+ok: react() from non-SYSTEM reverts
+ok: save() from non-proxy reverts
+ok: save() with wrong reactive sender reverts
+ok: vault after user withdraws 50 SAVE = 100000000000000000000
+
+ALL LOCAL LOOP CHECKS PASSED
+reactive=0xf8b7B276758c78AE8551cb0fb553Ed4832acF442 token=0xc7ABefE8c7D1fC555813E6b4511081e8fB710184 vault=0xc7d39fEe08cD4b6b936bFe5272F8AC44A49F1d48 callback=0x24d2E0bA3e5DbcCfBC7FCaC6c10C63fA049812E4
