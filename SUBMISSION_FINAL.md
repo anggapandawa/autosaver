@@ -24,7 +24,7 @@ https://blog.reactive.network/reactive-omni-buildathon-thirty-days-to-find-out-w
 
 | Required item | Status | Value / location |
 |---|---|---|
-| Public repository link | ⏳ TODO (user) | Push this repo to GitHub (public) and paste the link here |
+| Public repository link | ✅ READY | https://github.com/anggapandawa/autosaver |
 | Deployed contract addresses | ✅ READY | Section 4 below |
 | Tx hashes showing the full loop (origin → reactive → callback) | ✅ READY | Section 5 below (3 complete loops) |
 | Demo video under 3 minutes | ⏳ TODO (user) | Record per `DEMO_SCRIPT.md`, upload (YouTube unlisted), paste link here |
@@ -191,7 +191,7 @@ unchanged) and auth reverts for `react()`/`save()` — see `LOOP_EVIDENCE.md`.
 
 ## 7. Repository
 
-- Public repo link: **TODO — push this repo to GitHub (public) and paste the link here.**
+- Public repo link: https://github.com/anggapandawa/autosaver (public, pushed 28 Nov 2026).
   Local repo: `bounty-hunt/reactive-autosaver/` (clean, committed, no
   remote yet). Contents: `src/` (4 contracts), `test/` (MockSystem +
   local-loop harness), `script/` (deploy + live-loop scripts), `README.md`,
@@ -208,8 +208,8 @@ unchanged) and auth reverts for `react()`/`save()` — see `LOOP_EVIDENCE.md`.
 
 ## 9. Pre-submit checklist (for the user)
 
-- [ ] Push this repo to a public GitHub repo (needs your GitHub username or
-      an empty repo named `autosaver`) and paste the link into sections 1 & 7.
+- [x] Push this repo to a public GitHub repo — done 28 Nov 2026:
+      https://github.com/anggapandawa/autosaver (link in sections 1 & 7).
 - [ ] Record the demo video (< 3 min) per `DEMO_SCRIPT.md` and paste the
       link into sections 1 & 8.
 - [ ] Open https://dorahacks.io/hackathon/reactive-omni-buildathon/detail,
